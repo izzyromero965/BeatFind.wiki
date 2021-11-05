@@ -1,5 +1,5 @@
-# Wheelr
-Wheelr, a clone of Flickr, allows users to post Images, view Images, assign Images into Albums, and allows Users to Comment on Images.
+#BeatFind
+BeatFind, a clone of Flickr, allows users to post Images, view Images, assign Images into Albums, and allows Users to Comment on Images.
 
 ## 1. New account creation, log in, log out, and demo login
 
