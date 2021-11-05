@@ -1,1 +1,1 @@
-Welcome to the Wheelr wiki!
+![Database Schema ](https://github.com/jdrichardsappacad/mod-5-extra-resources/blob/main/assets/dbschemas/flickr.jpg?raw=true)
